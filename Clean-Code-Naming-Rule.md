@@ -1,4 +1,4 @@
-### 1. **변수, 클래스명 : 명사(None)**
+# 1. **변수, 클래스명 : 명사(None)**
 
 ```jsx
 class: FeatureExtract (X)
@@ -8,7 +8,7 @@ var: work (X)
 var: worker (O)
 ```
 
-### 2. 변수, 클래스명 : 관사X, to(2)를 제외한 전치사 가능한 생략
+# 2. 변수, 클래스명 : 관사X, to(2)를 제외한 전치사 가능한 생략
 
 ```jsx
 var: a_cat (X)
@@ -22,7 +22,7 @@ function: sentence_to_id()
 var: char2id
 ```
 
-### 3. iterators : 단수와 복수 구분
+# 3. iterators : 단수와 복수 구분
 
 ```python
 items = [1,2,3,4,5]
@@ -31,14 +31,14 @@ for item in items: # 아이템들 중에 아이템
     print(item)
 ```
 
-### 4. 함수명 : 동사+명사
+# 4. 함수명 : 동사+명사
 
 ```jsx
 function: id() (X)
 function: get_id() (O)
 ```
 
-### 5. Boolean 타입 변수 : is_boolean
+# 5. Boolean 타입 변수 : is_boolean
 
 - is_ 접두사(prefix)를 사용
 
